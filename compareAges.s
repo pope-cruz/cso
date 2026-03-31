@@ -1,6 +1,6 @@
 .global compareAges
-
 compareAges:
+    push %rbp
     mov 4(%rdi), %rcx # set the values from what was given by the function to rcx and rdx
     mov 4(%rsi), %rdx
     cmp %rcx, %rdx # compares the two values

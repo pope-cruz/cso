@@ -12,18 +12,18 @@ typedef struct Employee{
 }EMPLOYEE;
 
 
-int sumOfPowers(int n);                                 //this function should find the following sum: 1^2 + 2^2 + 3^2 + 4^2 + ... + n^2
+// int sumOfPowers(int n);                                 //this function should find the following sum: 1^2 + 2^2 + 3^2 + 4^2 + ... + n^2
 
-int compareAges(CUSTOMER* a, CUSTOMER* b);              //this function should test if  a->age == b->age. it returns 1 if they are equal; 0 otherwise.
-int findPaymentsSum(CUSTOMER* c, int num_of_pamyments); //this function should find the sum of all payments made by a given customer
+// int compareAges(CUSTOMER* a, CUSTOMER* b);              //this function should test if  a->age == b->age. it returns 1 if they are equal; 0 otherwise.
+// int findPaymentsSum(CUSTOMER* c, int num_of_payments); //this function should find the sum of all payments made by a given customer
 
 // extra credit
-int findSalariesSum(EMPLOYEE e[], int size);            //this function should find the sum of salaries in a given array of employees
+ int findSalariesSum(EMPLOYEE e[], int size);            //this function should find the sum of salaries in a given array of employees
 
 int main(){
     
     // TestCase-1
-    //printf("The sum is: %d\n",sumOfPowers(3));
+    // printf("The sum is: %d\n",sumOfPowers(3));
 
     // TestCase-2
     /*

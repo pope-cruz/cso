@@ -1,6 +1,8 @@
-.global sumOfPowers:
+.global sumOfPowers
+sumOfPowers:
+    push %rbp
     xor %rax, %rax # set the values of rax (final)
-    mov $1, rcx # set the initial pointer i
+    mov $1, %rcx # set the initial pointer i
 
 lol: # loop
     cmp %rcx, %rdi # check if rcx (pointer) hit rdi (highest int)
@@ -13,5 +15,4 @@ lol: # loop
 done:
     pop %rbp
     ret
-    
 .section .note.GNU-stack,"",@progbits
